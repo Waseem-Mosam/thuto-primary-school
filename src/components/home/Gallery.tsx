@@ -5,7 +5,7 @@ const images = [
     {
         src: "/assets/Gemini_Generated_Image_co4jfrco4jfrco4j-4.png",
         alt: "Students learning",
-        className: "col-span-1 md:col-span-2 row-span-2 aspect-video md:aspect-auto h-full"
+        className: "col-span-1 md:col-span-2 md:row-span-2 aspect-square md:aspect-auto h-64 md:h-full w-full"
     },
     {
         src: "/assets/Gemini_Generated_Image_co4jfrco4jfrco4j-5.png",
@@ -20,7 +20,7 @@ const images = [
     {
         src: "/assets/Gemini_Generated_Image_co4jfrco4jfrco4j-3.png",
         alt: "Library time",
-        className: "col-span-1 md:col-span-2 aspect-video md:aspect-[2/1]"
+        className: "col-span-1 md:col-span-2 aspect-video md:aspect-[2/1] w-full"
     }
 ]
 
@@ -42,7 +42,7 @@ export function Gallery() {
                     </Link>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[250px]">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-auto md:auto-rows-[250px]">
                     {images.map((img, idx) => (
                         <div key={idx} className={`relative group overflow-hidden rounded-2xl ${img.className}`}>
                             <div
